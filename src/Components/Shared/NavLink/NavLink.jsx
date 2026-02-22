@@ -8,9 +8,9 @@ export default function NavLink({ href, children }) {
     const isActive =
         href === "/"
             ? pathName === "/"
-            : pathName.startsWith(href);
+            :pathName. startsWith(href);
 
     // console.log(pathName);
-    return (<Link className={`${isActive && " bg-gray-500"}`} href={href}>{children}</Link>
+    return (<Link className={`${isActive && "bg-pink-500 text-white px-1 rounded-md"}`} href={href}>{children}</Link>
     )
 }

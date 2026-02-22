@@ -1,11 +1,11 @@
-import Container from '@/Components/Shared/Container/page'
-import Footer from '@/Components/Shared/Footer/page'
-import Navbar from '@/Components/Shared/Navbar/page'
+import Container from '@/Components/Shared/Container/Container'
+import Footer from '@/Components/Shared/Footer/Footer'
+import Navbar from '@/Components/Shared/Navbar/Navbar'
 import React from 'react'
 
 export default function layout({ children }) {
     return (
-        <div>
+        <div className='bg-[#ECF5F2] text-black'>
             <Navbar></Navbar>
             <Container>
                 {children}
