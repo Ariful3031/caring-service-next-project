@@ -28,15 +28,15 @@ export default function Footer() {
         {/* Logo Section */}
         <div>
           <div className="flex items-center gap-3">
-            <div className="bg-pink-500 text-white p-4 rounded-2xl text-2xl">
+            <div className="bg-teal-500 text-white p-4 rounded-2xl text-2xl">
               👶
             </div>
             <div>
-              <h2 className="text-2xl font-bold text-pink-500">
-                Baby Care
+              <h2 className="text-2xl font-bold text-teal-500">
+                Home Care
               </h2>
               <p className="text-sm tracking-widest">
-                Home Service
+                Service
               </p>
             </div>
           </div>
@@ -47,16 +47,16 @@ export default function Footer() {
 
           <div className="mt-4 space-y-2 text-sm">
             <p className="flex items-center gap-2">
-              <FaPhone className="text-pink-500" />
+              <FaPhone className="text-teal-500" />
               +8801739-508350
             </p>
             <p className="flex items-center gap-2">
-              <FaEnvelope className="text-pink-500" />
-              shebahubbd@gmail.com
+              <FaEnvelope className="text-teal-500" />
+              homecare@gmail.com
             </p>
             <p className="flex items-center gap-2">
-              <FaMapMarkerAlt className="text-pink-500" />
-              Baridhara, Dhaka 1229
+              <FaMapMarkerAlt className="text-teal-500" />
+              uttara, Dhaka 1229
             </p>
           </div>
         </div>
@@ -70,7 +70,7 @@ export default function Footer() {
             {quickLinks.map((link, i) => (
               <li
                 key={i}
-                className="hover:text-pink-500 cursor-pointer transition"
+                className="hover:text-teal-500 cursor-pointer transition"
               >
                 {link}
               </li>
@@ -87,7 +87,7 @@ export default function Footer() {
             {usefulLinks.map((link, i) => (
               <li
                 key={i}
-                className="hover:text-pink-500 cursor-pointer transition"
+                className="hover:text-teal-500 cursor-pointer transition"
               >
                 {link}
               </li>
@@ -109,7 +109,7 @@ export default function Footer() {
               (Icon, i) => (
                 <div
                   key={i}
-                  className="bg-pink-500 text-white p-3 rounded-full hover:scale-110 transition-transform duration-200 cursor-pointer"
+                  className="bg-teal-500 text-white p-3 rounded-full hover:scale-110 transition-transform duration-200 cursor-pointer"
                 >
                   <Icon size={18} />
                 </div>
@@ -120,7 +120,7 @@ export default function Footer() {
       </div>
 
       <div className="text-center py-4 border-t border-gray-300 text-sm">
-        © {new Date().getFullYear()} Baby Care. All rights reserved.
+        © {new Date().getFullYear()} Home Care. All rights reserved.
       </div>
     </footer>
   );

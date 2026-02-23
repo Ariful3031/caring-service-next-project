@@ -29,7 +29,8 @@ const CareJourney = () => {
   ]
   return (
     <div>
-      <h1 className="heading-title">3 Simple Steps to Start Your Care Journey</h1>
+      <h1 className="heading-title mb-4 md:mb-5">👉 আপনার কেয়ার যাত্রা শুরু করার ৩টি সহজ ধাপ 👍</h1>
+      <h1 className="heading-subtitle mb-4 md:mb-5">আমাদের সহজ তিন ধাপের প্রক্রিয়ায় কেয়ার সেবা নিন। দ্রুত, নিরাপদ এবং বিশ্বাসযোগ্য সেবা এখন আপনার হাতের মুঠোয়।</h1>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {demoCareData?.map((data) => (

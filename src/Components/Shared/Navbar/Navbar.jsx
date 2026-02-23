@@ -13,22 +13,27 @@ export default function Navbar() {
   const links = (
     <>
       <NavLink href="/">Home</NavLink>
-      <NavLink href="/service">Services</NavLink>
+      <NavLink href="/services">Services</NavLink>
+      <NavLink href="/contact">Contact</NavLink>
       <NavLink href="/login">Login</NavLink>
     </>
   );
 
   return (
-    <div className="bg-[#c6dde0]">
+    <div className="bg-[#c6dde0] sticky top-0 z-50">
       <Container>
         <div className="flex md:flex-row justify-between items-center py-3 gap-3">
 
           {/* Logo */}
-          <Image
+          {/* <Image
             src={profileImage}
             alt="Profile"
             className="w-12 h-12 md:w-14 md:h-14"
-          />
+          /> */}
+          <Link href={`/`}>
+          
+          <div className="text-2xl text-teal-600 font-bold">Home Care </div>
+          </Link>
 
 
 
@@ -42,7 +47,7 @@ export default function Navbar() {
           <div className="flex gap-2">
             {/* Login Button */}
             <Link href="/login">
-              <button className="px-3 py-2 bg-pink-500 text-white rounded-xl hover:scale-90 transition w-full md:w-auto">
+              <button className="btn-gradient">
                 Login
               </button>
             </Link>
@@ -61,7 +66,7 @@ export default function Navbar() {
       </Container>
       {/* Mobile Links */}
       {isOpen && (
-        <div className="flex w-20 flex-col md:hidden gap-3 text-black text-center">
+        <div className="absolute top-[74px] right-2 w-32 bg-white shadow-lg rounded-md p-3 flex flex-col gap-3 text-black text-center">
           {links}
         </div>
       )}

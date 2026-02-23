@@ -26,13 +26,14 @@ body {
 }
 
 .heading-title {
-  @apply text-[#40B75E] font-bold text-center text-3xl sm:text-4xl md:text-5xl mt-10 md:mt-20 mb-6 md:mb-10;
+  @apply text-teal-600 font-bold text-center text-3xl sm:text-4xl md:text-5xl mt-10 md:mt-20;
 }
 
 .heading-subtitle {
-  @apply bg-gray-500 text-center text-base sm:text-lg md:text-xl font-semibold px-4 py-2;
+  @apply text-gray-500 text-center text-base sm:text-lg md:text-xl font-semibold px-5 sm:px-16 py-2;
 }
 
 .btn-gradient {
-  @apply bg-gradient-to-r from-pink-500 to-purple-500 text-white px-4 py-2 rounded-lg transition;
+  @apply bg-gradient-to-r from-teal-300 to-teal-800 text-white px-4 py-2 rounded-md transition
+  inline-block hover:bg-gradient-to-r hover:from-teal-800 hover:to-teal-300;
 }

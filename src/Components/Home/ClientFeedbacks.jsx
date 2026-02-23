@@ -33,7 +33,7 @@ const ClientFeedbacks = () => {
     ];
     return (
         <div className="">
-            <h1 className='heading-title'>What Our Clients’ Say About Us?</h1>
+            <h1 className='heading-title mb-6'>What Our Clients’ Say About Us?</h1>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {feedbacks?.map((feedback) => (

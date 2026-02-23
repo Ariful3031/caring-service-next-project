@@ -15,7 +15,9 @@ const WhyChoose = () => {
 
     return (
         <div>
-            <h1 className='heading-title'>The Benefits of Choosing Us</h1>
+            <h1 className='heading-title mb-3 md:mb-5'>Home Care Service</h1>
+            <h2 className='heading-subtitle mb-3 md:mb-5'>আপনার বৃদ্ধ, অসুস্থ পিতা-মাতা কিংবা প্রিয়জনের যত্নে — আমরা আছি পাশে।
+                Home Care BD-এর দক্ষ ও প্রশিক্ষিত নার্স ও ব্রাদারগণ সরাসরি আপনার বাসায় গিয়ে পেশাদার ও সহানুভূতিশীল সেবা প্রদান করেন।আমাদের সেবা নিন — আপনার পরিবার থাকুক সুস্থ, নিরাপদ ও নিশ্চিন্ত।</h2>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 justify-items-center">
                 {
